@@ -1,0 +1,8 @@
+config.json
+library_index.json
+ambience_steady.json
+taste*.json
+listening_log.json
+library_embeddings.*
+.venv/
+models/
